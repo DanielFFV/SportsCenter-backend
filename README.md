@@ -86,21 +86,24 @@ Antes de comenzar, asegúrate de tener instalado:
 SportsCenter-backend/
 ├── src/
 │   ├── main/
-│   │   ├── java/com/sportscenter/
-│   │   │   ├── controller/        # Controladores REST
-│   │   │   ├── service/           # Lógica de negocio
-│   │   │   ├── repository/        # Interfaces de acceso a datos (JPA)
-│   │   │   ├── model/             # Entidades y clases de dominio
-│   │   │   ├── dto/               # Objetos de transferencia de datos
-│   │   │   └── exception/         # Manejo global de excepciones
+│   │   ├── java/
+│   │   │   └── com/inscripciones/demo/
+│   │   │       ├── controller/          # Controladores REST (endpoints de la API)
+│   │   │       ├── domain/              # Entidades y objetos del dominio de negocio
+│   │   │       ├── repository/          # Interfaces de persistencia con PostgreSQL (JPA)
+│   │   │       ├── usecase/             # Lógica de aplicación (casos de uso)
+│   │   │       ├── DemoApplication.java # Punto de entrada de Spring Boot
+│   │   │       └── WebConfig.java       # Configuración adicional (CORS, beans, etc.)
 │   │   └── resources/
-│   │       └── application.properties  # Configuración de la aplicación
+│   │       ├── application.yml          # Configuración principal
+│   │       └── application-dev.yml      # Configuración para entorno de desarrollo
 │   └── test/
-│       └── java/com/sportscenter/ # Pruebas unitarias e integración
-├── target/                        # Archivos compilados (generado por Maven)
-├── Demo.postman_collection.json   # Colección de pruebas de API
-├── pom.xml                        # Configuración de dependencias Maven
-├── LICENSE
+│       └── java/com/inscripciones/demo/ # Pruebas unitarias e integración
+├── target/                              # Archivos compilados (generado por Maven)
+├── Demo.postman_collection.json         # Colección de pruebas de API
+├── pom.xml                              # Configuración de dependencias Maven
+├── mvnw / mvnw.cmd                      # Maven Wrapper (no requiere Maven instalado)
+├── .gitignore
 └── README.md
 ```
 
