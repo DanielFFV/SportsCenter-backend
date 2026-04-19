@@ -1,0 +1,432 @@
+{
+	"info": {
+		"_postman_id": "7ff9d7c5-0a5c-48ba-85a3-1e6abc1d2a6a",
+		"name": "Demo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "23532037"
+	},
+	"item": [
+		{
+			"name": "Persona",
+			"item": [
+				{
+					"name": "Get Personas",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/personas",
+							"host": [
+								"http://127.0.0.1:8987/personas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Personas By Documento",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/personas/tipoDocumento/073f03e0-1472-48ac-91bb-84489757e9ed/12345678",
+							"host": [
+								"http://127.0.0.1:8987/personas"
+							],
+							"path": [
+								"tipoDocumento",
+								"073f03e0-1472-48ac-91bb-84489757e9ed",
+								"12345678"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Post Personas",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nombre\": \"Corredor 1\",\r\n    \"apellido\": \"Pérez\",\r\n    \"documento\": \"42344356789\",\r\n    \"tipoDocumentoUUID\": \"073f03e0-1472-48ac-91bb-84489757e9ed\",  \r\n    \"email\": \"juan.perez@example.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/personas",
+							"host": [
+								"http://127.0.0.1:8987/personas"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Grupo",
+			"item": [
+				{
+					"name": "Get Grupos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/grupos",
+							"host": [
+								"http://127.0.0.1:8987/grupos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Grupos By id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/grupos/fc9f51b2-e581-467c-a62d-4d0dcb31fc9b",
+							"host": [
+								"http://127.0.0.1:8987/grupos"
+							],
+							"path": [
+								"fc9f51b2-e581-467c-a62d-4d0dcb31fc9b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Grupos By Nombre",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/grupos/nombre/nnnn",
+							"host": [
+								"http://127.0.0.1:8987/grupos"
+							],
+							"path": [
+								"nombre",
+								"nnnn"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Grupo",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nombre\":\"primer grupo\",\r\n    \"cantidadCorredor\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/grupos",
+							"host": [
+								"http://127.0.0.1:8987/grupos"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CorredorGrupo",
+			"item": [
+				{
+					"name": "GET corredorGrupo",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/corredorgrupo",
+							"host": [
+								"http://127.0.0.1:8987/corredorgrupo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET corredorGrupo By Grupo",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/corredorgrupo/grupo/fc9f51b2-e581-467c-a62d-4d0dcb31fc9b",
+							"host": [
+								"http://127.0.0.1:8987/corredorgrupo"
+							],
+							"path": [
+								"grupo",
+								"fc9f51b2-e581-467c-a62d-4d0dcb31fc9b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET corredorGrupo By Corredor Grupo",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/corredorgrupo/corredor/3d169cba-5e2d-472f-a5e4-031a323ae403/grupo/fc9f51b2-e581-467c-a62d-4d0dcb31fc9b",
+							"host": [
+								"http://127.0.0.1:8987/corredorgrupo"
+							],
+							"path": [
+								"corredor",
+								"3d169cba-5e2d-472f-a5e4-031a323ae403",
+								"grupo",
+								"fc9f51b2-e581-467c-a62d-4d0dcb31fc9b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PostCorredorGrupo",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n \"corredor\":\"319f3e18-867c-47e5-9529-243eeaf8063b\",\r\n \"grupo\":\"fc9f51b2-e581-467c-a62d-4d0dcb31fc9b\",\r\n \"esCapitan\":false \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/corredorgrupo",
+							"host": [
+								"http://127.0.0.1:8987/corredorgrupo"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Carreras",
+			"item": [
+				{
+					"name": "GET carreras",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/carreras",
+							"host": [
+								"http://127.0.0.1:8987/carreras"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Post carreras Copy",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nombreCarrera\": \"pruebaInsert2\",\r\n    \"ubicacion\":\"cali\",\r\n    \"responsable\":\"to\",\r\n    \"identificacion\":\"idr2\",\r\n    \"fechaCarrera\":\"2023-08-12\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/carreras",
+							"host": [
+								"http://127.0.0.1:8987/carreras"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "RegistroCarrera",
+			"item": [
+				{
+					"name": "Get registroCarrera",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get registroCarrera by carrera",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera/carrera/55413d5c-777f-4e47-bf89-55871291b53b",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							],
+							"path": [
+								"carrera",
+								"55413d5c-777f-4e47-bf89-55871291b53b"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get registroCarrera by corredor",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera/corredor/3d169cba-5e2d-472f-a5e4-031a323ae403",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							],
+							"path": [
+								"corredor",
+								"3d169cba-5e2d-472f-a5e4-031a323ae403"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Salir carrera",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera/salirCarrera/ef402e3d-bb88-4c1c-8962-ea6e13b48995",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							],
+							"path": [
+								"salirCarrera",
+								"ef402e3d-bb88-4c1c-8962-ea6e13b48995"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get registroCarrera by carrera Copy 2",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera/activas/corredor/3d169cba-5e2d-472f-a5e4-031a323ae403",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							],
+							"path": [
+								"activas",
+								"corredor",
+								"3d169cba-5e2d-472f-a5e4-031a323ae403"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Registro persona",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"carrera\":\"e8cd25e4-4c03-4894-98bb-5f3fc6810502\",\r\n    \"corredor\":\"3d169cba-5e2d-472f-a5e4-031a323ae403\",\r\n    \"grupo\":\"fc9f51b2-e581-467c-a62d-4d0dcb31fc9b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/registrocarrera",
+							"host": [
+								"http://127.0.0.1:8987/registrocarrera"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Login",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"juan.perez@example.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8987/login",
+							"host": [
+								"http://127.0.0.1:8987/login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Tipo Documento",
+			"item": [
+				{
+					"name": "get TipoDocumento",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8987/tipoDocumento",
+							"host": [
+								"http://127.0.0.1:8987/tipoDocumento"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
